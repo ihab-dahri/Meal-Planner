@@ -1,0 +1,58 @@
+package fr.univrouen.mealplanner.model;
+
+import jakarta.annotation.PostConstruct;
+import jakarta.enterprise.context.ApplicationScoped;
+import jakarta.json.bind.Jsonb;
+import jakarta.json.bind.JsonbBuilder;
+
+import java.io.InputStream;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+
+@ApplicationScoped
+public class RecipeRepository {
+
+    private final Map<Integer, Recipe> recipes = new LinkedHashMap<>();
+    private int nextId = 1;
+
+    @PostConstruct
+    public void init() {
+        try (InputStream in = getClass().getResourceAsStream("/recipes.json");
+             Jsonb jsonb = JsonbBuilder.create()) {
+            Recipe[] list = jsonb.fromJson(in, Recipe[].class);
+            for (Recipe recipe : list) {
+                recipes.put(recipe.getId(), recipe);
+                nextId = Math.max(nextId, recipe.getId() + 1);
+            }
+        } catch (Exception e) {
+            System.out.println("Impossible de lire recipes.json : " + e.getMessage());
+        }
+    }
+
+    public List<Recipe> findAll() {
+        return new ArrayList<>(recipes.values());
+    }
+
+    public Recipe findById(int id) {
+        return recipes.get(id);
+    }
+
+    public Recipe add(Recipe recipe) {
+        recipe.setId(nextId);
+        recipes.put(nextId, recipe);
+        nextId++;
+        return recipe;
+    }
+
+    public Recipe update(int id, Recipe recipe) {
+        recipe.setId(id);
+        recipes.put(id, recipe);
+        return recipe;
+    }
+
+    public void delete(int id) {
+        recipes.remove(id);
+    }
+}

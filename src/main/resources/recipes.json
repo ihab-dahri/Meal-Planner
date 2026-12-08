@@ -1,0 +1,738 @@
+[
+  {
+    "id": 1,
+    "title": "Spaghetti Bolognese",
+    "description": "Classic Italian pasta with a rich meat sauce",
+    "prepTime": 45,
+    "servings": 4,
+    "tags": [
+      "italian",
+      "pasta",
+      "meat"
+    ],
+    "rating": 5,
+    "favorite": true,
+    "ingredients": [
+      {
+        "name": "spaghetti",
+        "quantity": 400,
+        "unit": "g",
+        "category": "grocery"
+      },
+      {
+        "name": "ground beef",
+        "quantity": 500,
+        "unit": "g",
+        "category": "meat"
+      },
+      {
+        "name": "onion",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "garlic clove",
+        "quantity": 2,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "tomato sauce",
+        "quantity": 500,
+        "unit": "mL",
+        "category": "grocery"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Chop the onion and garlic.",
+      "Brown the beef with the onion and garlic in olive oil.",
+      "Add the tomato sauce and simmer for 30 minutes.",
+      "Cook the spaghetti and serve with the sauce."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Margherita Pizza",
+    "description": "Homemade pizza with tomato mozzarella and basil",
+    "prepTime": 40,
+    "servings": 2,
+    "tags": [
+      "italian",
+      "vegetarian"
+    ],
+    "rating": 4,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "pizza dough",
+        "quantity": 300,
+        "unit": "g",
+        "category": "grocery"
+      },
+      {
+        "name": "tomato sauce",
+        "quantity": 150,
+        "unit": "mL",
+        "category": "grocery"
+      },
+      {
+        "name": "mozzarella",
+        "quantity": 200,
+        "unit": "g",
+        "category": "dairy"
+      },
+      {
+        "name": "basil leaves",
+        "quantity": 8,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 250°C.",
+      "Roll out the dough and spread the tomato sauce.",
+      "Add sliced mozzarella and bake for 12 minutes.",
+      "Top with basil and a drizzle of olive oil."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Chicken Curry",
+    "description": "Mild curry with chicken and coconut milk",
+    "prepTime": 40,
+    "servings": 4,
+    "tags": [
+      "asian",
+      "meat",
+      "spicy"
+    ],
+    "rating": 4,
+    "favorite": true,
+    "ingredients": [
+      {
+        "name": "chicken breast",
+        "quantity": 600,
+        "unit": "g",
+        "category": "meat"
+      },
+      {
+        "name": "onion",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "coconut milk",
+        "quantity": 400,
+        "unit": "mL",
+        "category": "grocery"
+      },
+      {
+        "name": "curry powder",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "spices"
+      },
+      {
+        "name": "rice",
+        "quantity": 300,
+        "unit": "g",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Cut the chicken into pieces.",
+      "Fry the onion then add the chicken and curry powder.",
+      "Pour the coconut milk and simmer for 20 minutes.",
+      "Serve with cooked rice."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Greek Salad",
+    "description": "Fresh salad with feta cheese and olives",
+    "prepTime": 15,
+    "servings": 2,
+    "tags": [
+      "salad",
+      "vegetarian",
+      "quick",
+      "healthy"
+    ],
+    "rating": 4,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "tomato",
+        "quantity": 3,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "cucumber",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "feta",
+        "quantity": 150,
+        "unit": "g",
+        "category": "dairy"
+      },
+      {
+        "name": "black olives",
+        "quantity": 80,
+        "unit": "g",
+        "category": "grocery"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Cut the tomatoes and cucumber into chunks.",
+      "Add the olives and crumbled feta.",
+      "Season with olive oil and serve."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "French Onion Soup",
+    "description": "Traditional soup topped with cheese croutons",
+    "prepTime": 60,
+    "servings": 4,
+    "tags": [
+      "french",
+      "soup",
+      "vegetarian"
+    ],
+    "rating": 3,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "onion",
+        "quantity": 6,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "butter",
+        "quantity": 50,
+        "unit": "g",
+        "category": "dairy"
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": 1000,
+        "unit": "mL",
+        "category": "grocery"
+      },
+      {
+        "name": "bread slices",
+        "quantity": 4,
+        "unit": "",
+        "category": "grocery"
+      },
+      {
+        "name": "grated cheese",
+        "quantity": 100,
+        "unit": "g",
+        "category": "dairy"
+      }
+    ],
+    "steps": [
+      "Slice the onions and cook them slowly in butter for 30 minutes.",
+      "Add the stock and simmer for 20 minutes.",
+      "Pour into bowls and top with bread and cheese.",
+      "Grill in the oven until golden."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Pancakes",
+    "description": "Fluffy pancakes for breakfast",
+    "prepTime": 20,
+    "servings": 4,
+    "tags": [
+      "dessert",
+      "quick",
+      "breakfast"
+    ],
+    "rating": 5,
+    "favorite": true,
+    "ingredients": [
+      {
+        "name": "flour",
+        "quantity": 250,
+        "unit": "g",
+        "category": "grocery"
+      },
+      {
+        "name": "milk",
+        "quantity": 500,
+        "unit": "mL",
+        "category": "dairy"
+      },
+      {
+        "name": "egg",
+        "quantity": 2,
+        "unit": "",
+        "category": "dairy"
+      },
+      {
+        "name": "sugar",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "grocery"
+      },
+      {
+        "name": "butter",
+        "quantity": 30,
+        "unit": "g",
+        "category": "dairy"
+      }
+    ],
+    "steps": [
+      "Mix the flour and sugar.",
+      "Add the eggs and milk and whisk until smooth.",
+      "Cook small ladles of batter in a buttered pan.",
+      "Flip when bubbles appear and cook the other side."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Salmon with Vegetables",
+    "description": "Oven-baked salmon with seasonal vegetables",
+    "prepTime": 30,
+    "servings": 2,
+    "tags": [
+      "fish",
+      "healthy"
+    ],
+    "rating": 4,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "salmon fillet",
+        "quantity": 2,
+        "unit": "",
+        "category": "fish"
+      },
+      {
+        "name": "zucchini",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "carrot",
+        "quantity": 2,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "lemon",
+        "quantity": 1,
+        "unit": "",
+        "category": "fruits"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 2,
+        "unit": "tbsp",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 200°C.",
+      "Cut the vegetables and place them in a dish with olive oil.",
+      "Add the salmon and lemon slices.",
+      "Bake for 20 minutes."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Ratatouille",
+    "description": "Provençal stewed vegetables",
+    "prepTime": 70,
+    "servings": 4,
+    "tags": [
+      "french",
+      "vegetarian",
+      "healthy"
+    ],
+    "rating": 4,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "eggplant",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "zucchini",
+        "quantity": 2,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "bell pepper",
+        "quantity": 2,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "tomato",
+        "quantity": 4,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "onion",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "olive oil",
+        "quantity": 3,
+        "unit": "tbsp",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Dice all the vegetables.",
+      "Cook the onion and peppers in olive oil.",
+      "Add the eggplant and zucchini then the tomatoes.",
+      "Simmer for 45 minutes."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Beef Burger",
+    "description": "Homemade burger with cheddar",
+    "prepTime": 25,
+    "servings": 2,
+    "tags": [
+      "meat",
+      "quick"
+    ],
+    "rating": 3,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "burger buns",
+        "quantity": 2,
+        "unit": "",
+        "category": "grocery"
+      },
+      {
+        "name": "ground beef",
+        "quantity": 300,
+        "unit": "g",
+        "category": "meat"
+      },
+      {
+        "name": "cheddar slices",
+        "quantity": 2,
+        "unit": "",
+        "category": "dairy"
+      },
+      {
+        "name": "lettuce leaves",
+        "quantity": 2,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "tomato",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      }
+    ],
+    "steps": [
+      "Shape two patties with the beef.",
+      "Cook the patties for 4 minutes on each side.",
+      "Add the cheddar at the end of cooking.",
+      "Assemble the burgers with lettuce and tomato."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Vegetable Stir-Fry",
+    "description": "Quick wok-fried vegetables with soy sauce",
+    "prepTime": 20,
+    "servings": 2,
+    "tags": [
+      "asian",
+      "vegetarian",
+      "quick",
+      "healthy"
+    ],
+    "rating": 4,
+    "favorite": true,
+    "ingredients": [
+      {
+        "name": "broccoli",
+        "quantity": 200,
+        "unit": "g",
+        "category": "vegetables"
+      },
+      {
+        "name": "carrot",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "bell pepper",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "soy sauce",
+        "quantity": 3,
+        "unit": "tbsp",
+        "category": "grocery"
+      },
+      {
+        "name": "noodles",
+        "quantity": 200,
+        "unit": "g",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Cut the vegetables into thin strips.",
+      "Cook the noodles.",
+      "Stir-fry the vegetables in a hot wok for 5 minutes.",
+      "Add the noodles and soy sauce and mix."
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Chocolate Cake",
+    "description": "Moist chocolate cake",
+    "prepTime": 50,
+    "servings": 8,
+    "tags": [
+      "dessert"
+    ],
+    "rating": 5,
+    "favorite": true,
+    "ingredients": [
+      {
+        "name": "dark chocolate",
+        "quantity": 200,
+        "unit": "g",
+        "category": "grocery"
+      },
+      {
+        "name": "butter",
+        "quantity": 150,
+        "unit": "g",
+        "category": "dairy"
+      },
+      {
+        "name": "sugar",
+        "quantity": 150,
+        "unit": "g",
+        "category": "grocery"
+      },
+      {
+        "name": "egg",
+        "quantity": 4,
+        "unit": "",
+        "category": "dairy"
+      },
+      {
+        "name": "flour",
+        "quantity": 80,
+        "unit": "g",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Melt the chocolate with the butter.",
+      "Whisk the eggs with the sugar.",
+      "Mix everything with the flour.",
+      "Bake for 25 minutes at 180°C."
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Lentil Soup",
+    "description": "Hearty soup with red lentils",
+    "prepTime": 35,
+    "servings": 4,
+    "tags": [
+      "soup",
+      "vegetarian",
+      "healthy"
+    ],
+    "rating": 3,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "red lentils",
+        "quantity": 250,
+        "unit": "g",
+        "category": "grocery"
+      },
+      {
+        "name": "carrot",
+        "quantity": 2,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "onion",
+        "quantity": 1,
+        "unit": "",
+        "category": "vegetables"
+      },
+      {
+        "name": "vegetable stock",
+        "quantity": 1200,
+        "unit": "mL",
+        "category": "grocery"
+      },
+      {
+        "name": "cumin",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "spices"
+      }
+    ],
+    "steps": [
+      "Chop the onion and carrots.",
+      "Cook them for 5 minutes then add the cumin.",
+      "Add the lentils and stock and simmer for 25 minutes.",
+      "Blend the soup and serve."
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Quiche Lorraine",
+    "description": "French savory tart with bacon",
+    "prepTime": 55,
+    "servings": 6,
+    "tags": [
+      "french",
+      "meat"
+    ],
+    "rating": 4,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "shortcrust pastry",
+        "quantity": 1,
+        "unit": "",
+        "category": "grocery"
+      },
+      {
+        "name": "bacon",
+        "quantity": 200,
+        "unit": "g",
+        "category": "meat"
+      },
+      {
+        "name": "egg",
+        "quantity": 3,
+        "unit": "",
+        "category": "dairy"
+      },
+      {
+        "name": "cream",
+        "quantity": 250,
+        "unit": "mL",
+        "category": "dairy"
+      },
+      {
+        "name": "grated cheese",
+        "quantity": 80,
+        "unit": "g",
+        "category": "dairy"
+      }
+    ],
+    "steps": [
+      "Preheat the oven to 180°C.",
+      "Line a tart pan with the pastry.",
+      "Cook the bacon and spread it on the pastry.",
+      "Mix eggs cream and cheese then pour over.",
+      "Bake for 35 minutes."
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Fruit Salad",
+    "description": "Fresh seasonal fruit salad",
+    "prepTime": 10,
+    "servings": 4,
+    "tags": [
+      "dessert",
+      "quick",
+      "healthy",
+      "vegetarian"
+    ],
+    "rating": 3,
+    "favorite": false,
+    "ingredients": [
+      {
+        "name": "apple",
+        "quantity": 2,
+        "unit": "",
+        "category": "fruits"
+      },
+      {
+        "name": "banana",
+        "quantity": 2,
+        "unit": "",
+        "category": "fruits"
+      },
+      {
+        "name": "orange",
+        "quantity": 2,
+        "unit": "",
+        "category": "fruits"
+      },
+      {
+        "name": "strawberries",
+        "quantity": 200,
+        "unit": "g",
+        "category": "fruits"
+      },
+      {
+        "name": "honey",
+        "quantity": 1,
+        "unit": "tbsp",
+        "category": "grocery"
+      }
+    ],
+    "steps": [
+      "Peel and cut all the fruits.",
+      "Mix them in a bowl with the honey.",
+      "Keep in the fridge until serving."
+    ]
+  }
+]
