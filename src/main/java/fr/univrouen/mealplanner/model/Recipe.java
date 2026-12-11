@@ -101,4 +101,21 @@ public class Recipe {
     public void setSteps(List<String> steps) {
         this.steps = steps;
     }
+        public Recipe scaledTo(int newServings) {
+        Recipe copy = new Recipe();
+        copy.setId(id);
+        copy.setTitle(title);
+        copy.setDescription(description);
+        copy.setPrepTime(prepTime);
+        copy.setServings(newServings);
+        copy.setTags(new ArrayList<>(tags));
+        copy.setRating(rating);
+        copy.setFavorite(favorite);
+        copy.setSteps(new ArrayList<>(steps));
+        for (Ingredient ingredient : ingredients) {
+            double quantity = Math.round(ingredient.getQuantity() * newServings / servings * 100) / 100.0;
+            copy.getIngredients().add(new Ingredient(ingredient.getName(), quantity, ingredient.getUnit(), ingredient.getCategory()));
+        }
+        return copy;
+    }
 }

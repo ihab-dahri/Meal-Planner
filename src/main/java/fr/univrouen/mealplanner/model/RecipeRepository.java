@@ -55,4 +55,20 @@ public class RecipeRepository {
     public void delete(int id) {
         recipes.remove(id);
     }
+        public List<Recipe> search(String keyword, String tag, Integer maxTime) {
+        List<Recipe> result = new ArrayList<>();
+        for (Recipe recipe : recipes.values()) {
+            if (keyword != null && !recipe.getTitle().toLowerCase().contains(keyword.toLowerCase())) {
+                continue;
+            }
+            if (tag != null && !tag.isBlank() && !recipe.getTags().contains(tag)) {
+                continue;
+            }
+            if (maxTime != null && recipe.getPrepTime() > maxTime) {
+                continue;
+            }
+            result.add(recipe);
+        }
+        return result;
+    }
 }
