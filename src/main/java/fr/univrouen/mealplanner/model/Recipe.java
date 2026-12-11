@@ -118,4 +118,30 @@ public class Recipe {
         }
         return copy;
     }
+        public String validate() {
+        if (title == null || title.isBlank()) {
+            return "title is required";
+        }
+        if (prepTime <= 0) {
+            return "prepTime must be greater than 0";
+        }
+        if (servings <= 0) {
+            return "servings must be greater than 0";
+        }
+        if (rating < 0 || rating > 5) {
+            return "rating must be between 1 and 5";
+        }
+        if (tags == null || ingredients == null || steps == null) {
+            return "tags, ingredients and steps must not be null";
+        }
+        for (Ingredient ingredient : ingredients) {
+            if (ingredient.getName() == null || ingredient.getName().isBlank()) {
+                return "each ingredient must have a name";
+            }
+            if (ingredient.getQuantity() <= 0) {
+                return "ingredient " + ingredient.getName() + " must have a quantity greater than 0";
+            }
+        }
+        return null;
+    }
 }
