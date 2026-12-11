@@ -10,6 +10,7 @@ import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.TreeMap;
 
 @ApplicationScoped
 public class RecipeRepository {
@@ -68,6 +69,19 @@ public class RecipeRepository {
                 continue;
             }
             result.add(recipe);
+        }
+        return result;
+    }
+        public List<TagCount> countTags() {
+        Map<String, Integer> counts = new TreeMap<>();
+        for (Recipe recipe : recipes.values()) {
+            for (String tag : recipe.getTags()) {
+                counts.put(tag, counts.getOrDefault(tag, 0) + 1);
+            }
+        }
+        List<TagCount> result = new ArrayList<>();
+        for (Map.Entry<String, Integer> entry : counts.entrySet()) {
+            result.add(new TagCount(entry.getKey(), entry.getValue()));
         }
         return result;
     }
