@@ -173,3 +173,43 @@ form textarea {
     font-style: italic;
     color: #888;
 }
+.menu-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.menu {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.menu th,
+.menu td {
+    padding: 0.6rem;
+    border: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+.menu thead th {
+    background: #2f6b4f;
+    color: #fff;
+}
+
+.menu tbody th {
+    width: 110px;
+    background: #f0f5f2;
+}
+
+.menu select {
+    width: 70%;
+    padding: 0.4rem;
+}
+
+.menu input {
+    width: 25%;
+    padding: 0.4rem;
+}
