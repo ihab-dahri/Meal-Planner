@@ -23,6 +23,8 @@ import jakarta.ws.rs.core.UriInfo;
 import java.net.URI;
 import java.util.ArrayList;
 import java.util.List;
+import fr.univrouen.mealplanner.model.MealSlot;
+import fr.univrouen.mealplanner.model.MenuRepository;
 
 @Path("recipes")
 @RequestScoped
@@ -30,6 +32,8 @@ public class RecipeResource {
 
     @Inject
     private RecipeRepository recipeRepository;
+    @Inject
+    private MenuRepository menuRepository;
 
     @GET
     @Produces(MediaType.APPLICATION_JSON)
@@ -152,6 +156,11 @@ public class RecipeResource {
     public Response deleteRecipe(@PathParam("id") int id) {
         if (recipeRepository.findById(id) == null) {
             return error(404, "Recipe " + id + " not found");
+        }
+        MealSlot slot = menuRepository.findByRecipe(id);
+        if (slot != null) {
+            return error(409, "Recipe " + id + " is used in this week's menu ("
+                    + slot.getDay() + ", " + slot.getMeal() + ")");
         }
         recipeRepository.delete(id);
         return Response.noContent().build();
