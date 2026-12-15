@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MealPlanner - Formulaire</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+    <h1>MealPlanner</h1>
+    <nav>
+        <a href="index.html">Recettes</a>
+        <a href="form.html">Nouvelle recette</a>
+    </nav>
+</header>
+
+<main>
+    <section class="box">
+        <h2 id="form-title">Nouvelle recette</h2>
+        <p id="error" class="error" hidden></p>
+
+        <form id="recipe-form">
+            <label>Titre <input type="text" id="title"></label>
+            <label>Description <textarea id="description"></textarea></label>
+            <label>Durée (min) <input type="number" id="prepTime"></label>
+            <label>Nombre de personnes <input type="number" id="servings"></label>
+            <label>Tags (séparés par des virgules) <input type="text" id="tags"></label>
+            <label>Note (0 à 5) <input type="number" id="rating" min="0" max="5" value="0"></label>
+            <label class="inline"><input type="checkbox" id="favorite"> Favori</label>
+            <label>Ingrédients (un par ligne : nom;quantité;unité;catégorie)
+                <textarea id="ingredients" placeholder="egg;4;;dairy&#10;flour;250;g;grocery"></textarea>
+            </label>
+            <label>Étapes (une par ligne) <textarea id="steps"></textarea></label>
+            <button type="submit" class="btn">Enregistrer</button>
+        </form>
+    </section>
+
+    <section id="quick" class="box">
+        <h2>Création rapide</h2>
+        <form method="post" action="api/recipes">
+            <label>Titre <input type="text" name="title"></label>
+            <label>Durée (min) <input type="number" name="prepTime"></label>
+            <label>Nombre de personnes <input type="number" name="servings"></label>
+            <label>Tags (séparés par des virgules) <input type="text" name="tags"></label>
+            <button type="submit" class="btn secondary">Créer</button>
+        </form>
+    </section>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/form.js"></script>
+</body>
+</html>
