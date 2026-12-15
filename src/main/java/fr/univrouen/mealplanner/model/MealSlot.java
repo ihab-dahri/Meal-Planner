@@ -14,31 +14,32 @@ public class MealSlot {
         return day;
     }
 
-    public void setDay(String day) {
+    public void setDay(String day){
         this.day = day;
+
+    }
+    public String getMeal(){
+        return meal ;
+
+    }
+    public void setMeal(String meal){
+        this.meal=meal;
     }
 
-    public String getMeal() {
-        return meal;
-    }
 
-    public void setMeal(String meal) {
-        this.meal = meal;
-    }
-
-    public int getRecipeId() {
+    public int getRecipeId(){
         return recipeId;
     }
+    public void setRecipeId(int recipeId){
 
-    public void setRecipeId(int recipeId) {
-        this.recipeId = recipeId;
+        this.recipeId=recipeId;
     }
 
-    public int getServings() {
+    public int getServings(){
         return servings;
     }
-
-    public void setServings(int servings) {
-        this.servings = servings;
+    public void setServings(int servings){
+        this.servings=servings;
     }
+
 }
