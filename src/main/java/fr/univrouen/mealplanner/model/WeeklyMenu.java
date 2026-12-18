@@ -20,7 +20,7 @@ public class WeeklyMenu {
 
     public static String currentWeek() {
         LocalDate today = LocalDate.now();
-        return String.format("%d-W%02d", today.get(IsoFields.WEEK_BASED_YEAR), today.get(IsoFields.WEEK_OF_WEEK_BASED_YEAR));
+        return String.format("%d", today.get(IsoFields.WEEK_BASED_YEAR), today.get(IsoFields.WEEK_OF_WEEK_BASED_YEAR));
     }
 
     public String getWeek() {
